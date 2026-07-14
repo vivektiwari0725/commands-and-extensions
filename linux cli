@@ -1,0 +1,2 @@
+apt install freerdp2-x11
+xfreerdp /u:username /d:domain /p:pass /v:version or commonly called ip address /cert:ignore (for ignoring checking trust certificate because it is generally self sihned and not trusted by the cli)
